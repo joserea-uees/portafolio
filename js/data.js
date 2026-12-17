@@ -229,6 +229,6 @@ const CONTACT = {
   name: "José Miguel Rea",
   role: "Computer Science Engineering Student & Software Developer",
   email: "tu-correo@example.com",
-  github: "https://github.com/tu-usuario",
-  linkedin: "https://linkedin.com/in/tu-usuario"
+  github: "https://github.com/joserea-uees",
+  linkedin: "https://www.linkedin.com/in/jos%C3%A9-rea-620a66394/"
 };

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Monograma AS — José Rea</title>
+  <g fill="#181A2A" stroke="#181A2A" stroke-width="6" stroke-linejoin="round">
+    <!-- La S forma el vértice y la barra inferior de la A. -->
+    <path d="M180 20 248 138 228 173 180 90 151 140 248 308H112L92 273H187L112 143Z"/>
+    <!-- Piernas de la A, con el mismo ángulo y grosor que la S. -->
+    <path d="M92 178 112 213 57 308H17Z"/>
+    <path d="M268 178 343 308H303L248 213Z"/>
+  </g>
+</svg>
