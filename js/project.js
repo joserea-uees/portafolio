@@ -30,6 +30,7 @@
     return THUMB_GRADIENTS[hash % THUMB_GRADIENTS.length];
   }
   function categoryLabel(cat) {
+    if (cat === "professional") return "Proyecto profesional";
     return cat === "university" ? "Proyecto universitario" : "Proyecto personal";
   }
 

@@ -980,3 +980,5 @@ img { max-width: 100%; display: block; }
 .timeline-credential:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .about-photo { display: block; height: auto; object-fit: cover; background: var(--bg-soft); }
+
+.project-category.professional { color: var(--violet-deep); border-color: rgba(108,92,231,.3); }

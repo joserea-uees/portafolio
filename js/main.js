@@ -25,6 +25,7 @@
   }
 
   function categoryLabel(cat) {
+    if (cat === "professional") return "Profesional";
     return cat === "university" ? "Universitario" : "Personal";
   }
 

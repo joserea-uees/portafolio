@@ -30,6 +30,30 @@
 
 const PROJECTS = [
   {
+    "id": "pulsotek-recaudaciones",
+    "title": "Pulsotek — Recaudaciones e Imprenta",
+    "description": "Aplicación web desarrollada con React para la Cámara de Comercio de Samborondón — Pulsotek, orientada a la administración de recaudaciones, servicios, productos y pedidos de imprenta.",
+    "category": "professional",
+    "featured": true,
+    "technologies": [
+      "React"
+    ],
+    "image": "assets/projects/pulsotek-recaudaciones.png",
+    "imageAlt": "Pantalla de inicio de sesión de la plataforma Recaudaciones e Imprenta de Pulsotek",
+    "imageCaption": "Acceso a la plataforma operativa Recaudaciones e Imprenta de Pulsotek.",
+    "github": "",
+    "demo": "",
+    "problem": "La organización necesitaba una plataforma para centralizar la administración de recaudaciones y las operaciones relacionadas con servicios, productos y pedidos de imprenta.",
+    "solution": "Desarrollé una aplicación web con React para reunir estas operaciones en una misma interfaz, con una pantalla de acceso para el personal.",
+    "features": [
+      "Interfaz desarrollada con React.",
+      "Pantalla de inicio de sesión con usuario y contraseña.",
+      "Plataforma orientada a recaudaciones, servicios, productos y pedidos de imprenta."
+    ],
+    "role": "Desarrollo web con React para la Cámara de Comercio de Samborondón — Pulsotek.",
+    "learned": "Aplicación de React en un proyecto empresarial y organización de una interfaz en torno a los procesos de la organización."
+  },
+  {
     "id": "vitestory-frontend",
     "title": "ViteStory — Historia clínica digital",
     "description": "Frontend de historia clínica digital con sitio informativo, acceso por organización y gestión de pacientes, antecedentes y alergias. Desarrollado con React y TypeScript e integrado con una API REST.",
