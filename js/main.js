@@ -70,17 +70,59 @@
   let activeType = "all";
   let activeTech = "all";
 
-  // Poblar el <select> de tecnologías a partir de lo que realmente usan los proyectos.
+  const techOptions = document.getElementById("techOptions");
+  function closeTechFilter(returnFocus = false) {
+    techOptions.hidden = true;
+    techSelect.setAttribute("aria-expanded", "false");
+    if (returnFocus) techSelect.focus();
+  }
+  function openTechFilter(last = false) {
+    techOptions.hidden = false;
+    techSelect.setAttribute("aria-expanded", "true");
+    const options = [...techOptions.children];
+    (last ? options[options.length - 1] : techOptions.querySelector('[aria-selected="true"]')).focus();
+  }
   function populateTechFilter() {
     const allTechs = new Set();
     PROJECTS.forEach((p) => p.technologies.forEach((t) => allTechs.add(t)));
-    [...allTechs].sort().forEach((t) => {
-      const opt = document.createElement("option");
-      opt.value = t;
-      opt.textContent = t;
-      techSelect.appendChild(opt);
+    ["all", ...[...allTechs].sort()].forEach((value, index) => {
+      const option = el("button", { type: "button", role: "option", "aria-selected": String(index === 0), tabindex: "-1", class: "tech-option" });
+      option.textContent = value === "all" ? "Todas las tecnologías" : value;
+      option.addEventListener("click", () => {
+        activeTech = value;
+        techSelect.querySelector("span").textContent = option.textContent;
+        [...techOptions.children].forEach((item) => item.setAttribute("aria-selected", String(item === option)));
+        closeTechFilter(true);
+        renderProjects();
+      });
+      techOptions.appendChild(option);
     });
   }
+  techSelect.addEventListener("click", () => techOptions.hidden ? openTechFilter() : closeTechFilter());
+  techSelect.addEventListener("keydown", (event) => {
+    if (["ArrowDown", "ArrowUp"].includes(event.key)) {
+      event.preventDefault();
+      openTechFilter(event.key === "ArrowUp");
+    }
+  });
+  techOptions.addEventListener("keydown", (event) => {
+    const options = [...techOptions.children];
+    const index = options.indexOf(document.activeElement);
+    let next;
+    if (event.key === "ArrowDown") next = (index + 1) % options.length;
+    if (event.key === "ArrowUp") next = (index - 1 + options.length) % options.length;
+    if (event.key === "Home") next = 0;
+    if (event.key === "End") next = options.length - 1;
+    if (next !== undefined) { event.preventDefault(); options[next].focus(); }
+    if (event.key === "Escape") { event.preventDefault(); closeTechFilter(true); }
+    if (event.key === "Tab") closeTechFilter();
+  });
+  document.addEventListener("click", (event) => {
+    if (!techSelect.parentElement.contains(event.target)) closeTechFilter();
+  });
+  techSelect.parentElement.addEventListener("focusout", (event) => {
+    if (!techSelect.parentElement.contains(event.relatedTarget)) closeTechFilter();
+  });
 
   function matchesFilters(project) {
     const typeOk =
@@ -126,7 +168,11 @@
       class: "project-thumb",
       style: `background:${thumbGradientFor(p.id)}`
     });
-    thumb.appendChild(el("span", { class: "project-thumb-glyph" }, [document.createTextNode("</>")]));
+    if (p.image) {
+      thumb.appendChild(el("img", { src: p.image, alt: p.imageAlt || p.title, loading: "lazy", decoding: "async" }));
+    } else {
+      thumb.appendChild(el("span", { class: "project-thumb-glyph" }, [document.createTextNode("</>")]));
+    }
     if (p.featured) {
       const badge = el("span", { class: "project-featured-badge" });
       badge.innerHTML = '<i data-lucide="star"></i> Destacado';
@@ -178,10 +224,6 @@
     });
   });
 
-  techSelect.addEventListener("change", () => {
-    activeTech = techSelect.value;
-    renderProjects();
-  });
 
   populateTechFilter();
   renderProjects();
@@ -214,6 +256,11 @@
       <span class="timeline-place">${item.place}</span>
       <p class="desc">${item.description}</p>
     `;
+    if (item.credential) {
+      const credential = el("a", { href: item.credential, target: "_blank", rel: "noopener noreferrer", class: "timeline-credential" });
+      credential.textContent = "Ver credencial ↗";
+      node.appendChild(credential);
+    }
     timelineEl.appendChild(node);
   });
 

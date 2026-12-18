@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">ViteStory — Historias clínicas</title><desc id="desc">Ilustración de los módulos de la aplicación, sin datos de pacientes.</desc>
+<rect width="1280" height="800" fill="#edf3f6"/><g font-family="Arial, sans-serif">
+<rect x="48" y="48" width="1184" height="704" rx="20" fill="#fff"/>
+<path d="M68 48h235v704H68q-20 0-20-20V68q0-20 20-20" fill="#153b43"/>
+<rect x="76" y="82" width="40" height="40" rx="10" fill="#2aa896"/><path d="M89 102h14m-7-7v14" stroke="white" stroke-width="3"/>
+<text x="130" y="100" fill="white" font-size="23" font-weight="700">ViteStory</text><text x="130" y="120" fill="#a6c8cc" font-size="10" letter-spacing="2">HISTORIAS CLÍNICAS</text>
+<text x="78" y="188" fill="#a6c8cc" font-size="12">GENERAL</text><text x="84" y="223" fill="#d6e8e9" font-size="16">Panel y reportes</text><text x="84" y="263" fill="#d6e8e9" font-size="16">Agenda médica</text>
+<text x="78" y="323" fill="#a6c8cc" font-size="12">PACIENTES</text><rect x="66" y="340" width="220" height="44" rx="8" fill="#29616a"/><text x="84" y="368" fill="white" font-size="16">Historia clínica</text><text x="84" y="414" fill="#d6e8e9" font-size="16">Antecedentes</text>
+<text x="78" y="474" fill="#a6c8cc" font-size="12">ATENCIÓN MÉDICA</text><text x="84" y="513" fill="#d6e8e9" font-size="16">Consultas</text><text x="84" y="553" fill="#d6e8e9" font-size="16">Recetas médicas</text><text x="84" y="593" fill="#d6e8e9" font-size="16">Órdenes y exámenes</text><text x="84" y="633" fill="#d6e8e9" font-size="16">Certificados médicos</text>
+<text x="344" y="101" fill="#72838c" font-size="16">Consultorio / Historia clínica</text><path d="M303 135h929" stroke="#e7edef"/>
+<text x="344" y="205" fill="#173b43" font-size="34" font-weight="700">La atención, en un solo lugar.</text><text x="344" y="242" fill="#72838c" font-size="18">Pacientes, documentos y seguimiento clínico.</text>
+<rect x="344" y="283" width="840" height="124" rx="12" fill="#eaf6f3"/><circle cx="397" cy="345" r="28" fill="#cceae2"/><path d="M385 345h24m-12-12v24" stroke="#258574" stroke-width="3"/><text x="449" y="337" font-size="23" font-weight="700" fill="#173b43">Historia clínica</text><text x="449" y="370" font-size="16" fill="#53776f">Antecedentes · Consultas · Documentos</text>
+<g fill="#fff" stroke="#dce7eb"><rect x="344" y="438" width="400" height="110" rx="12"/><rect x="768" y="438" width="416" height="110" rx="12"/><rect x="344" y="570" width="400" height="110" rx="12"/><rect x="768" y="570" width="416" height="110" rx="12"/></g>
+<g fill="#173b43" font-size="21" font-weight="700"><text x="370" y="481">Agenda médica</text><text x="795" y="481">Recetas y órdenes</text><text x="370" y="613">Panel y reportes</text><text x="795" y="613">Usuarios y permisos</text></g>
+<g fill="#72838c" font-size="15"><text x="370" y="516">Organización de citas</text><text x="795" y="516">Documentos para impresión</text><text x="370" y="648">Resumen de actividad por fechas</text><text x="795" y="648">Acceso según rol y consultorio</text></g>
+<text x="1184" y="725" text-anchor="end" fill="#83979f" font-size="12">ILUSTRACIÓN DE REFERENCIA · SIN DATOS DE PACIENTES</text></g></svg>

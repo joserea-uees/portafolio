@@ -24,158 +24,195 @@
  *   learned:       qué aprendiste
  * }
  * ------------------------------------------------------------------
- * NOTA: Los proyectos de abajo son EJEMPLOS/PLACEHOLDER. Reemplaza el
- * contenido, las imágenes y los links por tus proyectos reales.
+ * Proyectos universitarios y personales.
  * ------------------------------------------------------------------
  */
 
 const PROJECTS = [
   {
-    id: "gestor-academico",
-    title: "Sistema de Gestión Académica",
-    description: "Plataforma para administrar matrículas, notas y horarios de una facultad universitaria.",
-    category: "university",
-    featured: true,
-    technologies: ["Laravel", "PHP", "MySQL", "JavaScript"],
-    image: "placeholder-1",
-    video: "",
-    github: "https://github.com/tu-usuario/gestor-academico",
-    demo: "",
-    problem: "[Placeholder] El proceso de matrícula y registro de notas se llevaba en hojas de cálculo, generando errores y demoras entre estudiantes, docentes y la secretaría académica.",
-    solution: "[Placeholder] Se desarrolló un sistema web con roles diferenciados (estudiante, docente, administrador) que centraliza matrículas, calificaciones y horarios en una sola base de datos.",
-    features: [
-      "Autenticación por roles (estudiante, docente, administrador)",
-      "Registro y consulta de notas en tiempo real",
-      "Generación automática de horarios sin cruces",
-      "Panel de reportes exportables en PDF"
+    "id": "vitestory-frontend",
+    "title": "ViteStory — Historia clínica digital",
+    "description": "Frontend de historia clínica digital con sitio informativo, acceso por organización y gestión de pacientes, antecedentes y alergias. Desarrollado con React y TypeScript e integrado con una API REST.",
+    "category": "personal",
+    "featured": true,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "CSS",
+      "Vite",
+      "Zod"
     ],
-    role: "[Placeholder] Desarrollo backend completo con Laravel, diseño de la base de datos relacional y parte de la lógica de generación de horarios.",
-    learned: "[Placeholder] A estructurar relaciones complejas en bases de datos y a trabajar con arquitectura MVC en un proyecto de tamaño real, en equipo."
+    "image": "assets/projects/vitestory-acceso.png",
+    "imageAlt": "Pantalla de acceso de ViteStory con fondo verde, hélice de ADN y formulario de usuario institucional y contraseña",
+    "imageCaption": "Pantalla de inicio de sesión de ViteStory, con acceso mediante usuario institucional y contraseña.",
+    "github": "",
+    "githubPending": true,
+    "demo": "https://vitestory-historia-clinica.firebaseapp.com/",
+    "problem": "El equipo de un consultorio necesita encontrar pacientes y consultar sus antecedentes y alergias dentro de la organización correspondiente. La interfaz debe respetar los permisos del personal y evitar que una edición sobrescriba cambios clínicos realizados por otra persona.",
+    "solution": "Desarrollé un frontend con React y TypeScript que integra un home informativo y el acceso al sistema clínico. Consume una API REST con sesión por cookies, selección de organización y permisos por rol. Los formularios validan los datos y conservan el borrador cuando se detecta un conflicto, con una comparación del registro actual antes de continuar.",
+    "features": [
+      "Home informativo con secciones de funciones, beneficios y contacto, imágenes locales, animaciones y diseño adaptable.",
+      "Inicio, restauración y cierre de sesión con cookies y protección CSRF, sin almacenar datos clínicos en el navegador.",
+      "Selección de organización y acceso según rol: médico, asistente o administrador.",
+      "Búsqueda de pacientes desde dos caracteres, espera de 400 ms, cancelación de consultas anteriores y paginación por cursor.",
+      "Registro manual, edición demográfica y consulta de la ficha del paciente.",
+      "Gestión de antecedentes y alergias para médicos, con fecha clínica, autoría, estados y correcciones motivadas.",
+      "Control de versión para registros clínicos y comparación de conflictos sin perder el borrador.",
+      "Formularios validados con Zod, estados de carga y error, navegación por teclado y aviso de cambios sin guardar."
+    ],
+    "role": "Proyecto personal: desarrollo del frontend clínico, integración del home de ViteStory, diseño de acceso, formularios y pantallas de pacientes, conexión con la API REST y pruebas del cliente HTTP.",
+    "learned": "Integración de React y TypeScript con una API REST basada en cookies y CSRF, validación con Zod y control de permisos por organización. Profundicé en cancelación de solicitudes, manejo de conflictos de edición, protección de borradores y composición de interfaces adaptables con estilos aislados para el home."
   },
   {
-    id: "app-finanzas-personales",
-    title: "Finly — Finanzas Personales",
-    description: "Aplicación web para registrar gastos, ingresos y visualizar hábitos financieros con gráficos.",
-    category: "personal",
-    featured: true,
-    technologies: ["React", "Node.js", "PostgreSQL"],
-    image: "placeholder-2",
-    video: "",
-    github: "https://github.com/tu-usuario/finly",
-    demo: "https://finly-demo.example.com",
-    problem: "[Placeholder] Quería entender en qué se me iba el dinero cada mes, pero las apps que probé eran demasiado complejas o de pago.",
-    solution: "[Placeholder] Construí una app minimalista donde registro movimientos rápidamente y veo gráficos de tendencias por categoría, todo en una sola pantalla.",
-    features: [
-      "Registro rápido de ingresos y gastos por categoría",
-      "Gráficos de tendencia mensual",
-      "Metas de ahorro con progreso visual",
-      "Exportación de datos a CSV"
+    "id": "spare-frontend",
+    "title": "SPARE — Frontend",
+    "description": "Interfaz web de planificación académica y reservas de espacios. Aprobaciones, notificaciones y reportes conectados a una API REST.",
+    "category": "university",
+    "featured": true,
+    "technologies": [
+      "Angular",
+      "TypeScript",
+      "Tailwind CSS",
+      "RxJS",
+      "Chart.js",
+      "SheetJS",
+      "jsPDF"
     ],
-    role: "[Placeholder] Proyecto individual: diseño de la interfaz, API REST con Node.js/Express y modelado de la base de datos en PostgreSQL.",
-    learned: "[Placeholder] A diseñar una API REST desde cero y a tomar decisiones de UX cuando no hay un cliente dictando los requisitos."
+    "image": "assets/projects/spare-frontend.png",
+    "imageAlt": "Panel general de SPARE, sistema de planificación académica y reservas de espacios",
+    "imageCaption": "Vista general de la aplicación SPARE. Proyecto académico colaborativo de la UEES.",
+    "github": "https://github.com/uees-ucom351-po2-2026/spare-frontend",
+    "demo": "",
+    "problem": "La gestión académica y las reservas requieren consultar solicitudes, conocer su estado y registrar decisiones con información clara. Los usuarios necesitan una interfaz que facilite ese seguimiento y permita consultar reportes desde un mismo lugar.",
+    "solution": "Participé en la interfaz de los módulos del Grupo 5 y su integración con servicios HTTP. La aplicación permite filtrar solicitudes, consultar el detalle y el historial, confirmar decisiones y mostrar el motivo cuando una operación no se puede guardar.",
+    "features": [
+      "Bandeja con filtros por tipo, estado y fechas.",
+      "Aprobación, rechazo y solicitud de cambios con modales de confirmación.",
+      "Mensajes de error y cierre del detalle únicamente después de guardar correctamente.",
+      "Consulta de historial y notificaciones.",
+      "Cinco reportes con gráficos y exportación a Excel y PDF.",
+      "Adaptadores HTTP con autenticación JWT y configuración para API o mocks."
+    ],
+    "role": "Proyecto académico colaborativo de la UEES. Participación en aprobaciones y reportería del Grupo 5, ajustes de interfaz e integración del frontend con la API de Reportería.",
+    "learned": "Integración de aplicaciones Angular con APIs REST, manejo de operaciones asíncronas con RxJS y actualización de pantallas a partir de respuestas del servidor. También reforcé el diseño de confirmaciones y mensajes de error para acciones de aprobación."
   },
   {
-    id: "api-inventario",
-    title: "API de Inventario para PyMEs",
-    description: "API RESTful para el control de stock, proveedores y ventas de pequeños negocios.",
-    category: "university",
-    featured: false,
-    technologies: ["Python", "PostgreSQL", "Docker"],
-    image: "placeholder-3",
-    video: "",
-    github: "https://github.com/tu-usuario/api-inventario",
-    demo: "",
-    problem: "[Placeholder] Como proyecto de curso, se pidió resolver un problema real de un negocio local: no tenían forma digital de controlar su inventario.",
-    solution: "[Placeholder] Se diseñó una API documentada que permite gestionar productos, proveedores y ventas, pensada para conectarse luego a cualquier frontend.",
-    features: [
-      "CRUD completo de productos y proveedores",
-      "Control de stock con alertas de bajo inventario",
-      "Autenticación con tokens JWT",
-      "Contenedorizada con Docker para fácil despliegue"
+    "id": "spare-api-reporteria",
+    "title": "SPARE API Reportería",
+    "description": "Backend del Grupo 5 para flujos de aprobación, notificaciones, cinco reportes y exportaciones SIAC con bitácora persistente.",
+    "category": "university",
+    "featured": true,
+    "technologies": [
+      "NestJS",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "TypeORM",
+      "JWT",
+      "Swagger",
+      "Docker",
+      "Vitest",
+      "Supertest",
+      "Bruno"
     ],
-    role: "[Placeholder] Diseño de la arquitectura de la API y de la base de datos, además de la documentación técnica para el equipo.",
-    learned: "[Placeholder] Buenas prácticas de diseño de APIs REST, versionado y cómo empaquetar un proyecto con Docker para que cualquiera lo levante igual."
+    "image": "assets/projects/spare-api-reporteria.jpg",
+    "imageAlt": "Documentación Swagger de SPARE API Reportería con endpoints de reportes y aprobaciones",
+    "imageCaption": "Documentación real de la API en Swagger, capturada en el entorno local de pruebas de G5.",
+    "github": "https://github.com/uees-ucom351-po2-2026/spare-api-reporteria",
+    "demo": "",
+    "problem": "El sistema necesita centralizar las solicitudes y decisiones de aprobación, mantener su historial y ofrecer reportes y exportaciones con controles de acceso. Las decisiones también requieren validaciones para evitar operaciones duplicadas o incompatibles.",
+    "solution": "Desarrollamos un servicio REST con NestJS y PostgreSQL, con flujos por niveles, permisos, transacciones y control de concurrencia. El backend expone consultas de reportes y generación de archivos SIAC, documenta sus contratos con Swagger y conserva las exportaciones en una bitácora.",
+    "features": [
+      "CRUD y activación de flujos de aprobación por niveles.",
+      "Envío, consulta y seguimiento de solicitudes e historial.",
+      "Aprobación, rechazo y solicitud de cambios con permisos y control de versión.",
+      "Notificaciones asociadas a solicitudes y niveles.",
+      "Cinco reportes con filtros y alcance por rol.",
+      "Exportación SIAC en JSON y CSV con registro persistente.",
+      "Migraciones y seeds, documentación Swagger y colección Bruno.",
+      "35 pruebas aprobadas en el entorno de prueba con PostgreSQL y servicios externos simulados."
+    ],
+    "role": "Desarrollo colaborativo del backend del Grupo 5 y su integración con el frontend, con trabajo en contratos HTTP, configuración, validación y documentación técnica.",
+    "learned": "Diseño de APIs con NestJS, persistencia mediante TypeORM, autenticación JWT y validación de permisos. Profundicé en transacciones, concurrencia y pruebas HTTP, además de documentar contratos para una arquitectura de servicios."
   },
   {
-    id: "portfolio-anterior",
-    title: "Portafolio v1",
-    description: "Primera versión de mi portafolio personal, construida solo con HTML, CSS y JavaScript puro.",
-    category: "personal",
-    featured: false,
-    technologies: ["JavaScript"],
-    image: "placeholder-4",
-    video: "",
-    github: "https://github.com/tu-usuario/portfolio-v1",
-    demo: "",
-    problem: "[Placeholder] Necesitaba un lugar propio para mostrar lo que iba aprendiendo, sin depender de plantillas.",
-    solution: "[Placeholder] Un sitio simple, sin frameworks, para practicar fundamentos de HTML, CSS y JS antes de dar el salto a librerías más grandes.",
-    features: [
-      "Diseño 100% responsive sin frameworks",
-      "Animaciones con CSS puro",
-      "Formulario de contacto conectado a un servicio externo"
+    "id": "oncogastro",
+    "title": "ONCOGASTRO — Sitio web médico",
+    "description": "Sitio informativo de un centro médico especializado en salud digestiva y cirugía oncológica. Presenta especialidades, equipo médico y canales de contacto.",
+    "category": "personal",
+    "featured": true,
+    "technologies": ["React", "TypeScript", "Tailwind CSS", "Vite", "Firebase Hosting"],
+    "image": "assets/projects/oncogastro.png",
+    "imageAlt": "Página de inicio de ONCOGASTRO con especialidades de salud digestiva y cirugía oncológica",
+    "github": "https://github.com/joserea-uees/oncogastro",
+    "demo": "https://oncogastro.web.app",
+    "problem": "El centro médico necesita presentar sus especialidades y su equipo en un espacio claro, donde las personas puedan consultar información y encontrar los canales de contacto desde el celular o la computadora.",
+    "solution": "Desarrollé un sitio informativo con React y TypeScript, organizado en componentes y secciones reutilizables. Separé los datos de especialidades, profesionales y contacto de la interfaz para facilitar su actualización, y configuré la publicación en Firebase Hosting.",
+    "features": [
+      "Presentación de gastroenterología, cirugía general, laparoscópica y oncológica.",
+      "Sección de equipo médico con formación y perfiles profesionales.",
+      "Páginas de procedimientos por especialidad, preparadas para incorporar galerías.",
+      "Canales de contacto y acceso a WhatsApp al configurar el número de citas.",
+      "Diseño adaptable, navegación por secciones y enlace para saltar al contenido.",
+      "Aviso de privacidad en una ventana modal.",
+      "Despliegue en Firebase Hosting con rutas para las páginas de procedimientos."
     ],
-    role: "[Placeholder] Proyecto individual, de principio a fin.",
-    learned: "[Placeholder] Los fundamentos que después me facilitaron aprender React y otros frameworks más rápido."
+    "role": "Proyecto personal: desarrollo del frontend, diseño de la interfaz, organización del contenido y configuración de Firebase Hosting.",
+    "learned": "Desarrollo de interfaces con React y TypeScript, composición de componentes y separación de datos y presentación. También reforcé el diseño adaptable, la accesibilidad de navegación y la configuración de rutas para desplegar un sitio con Vite y Firebase Hosting."
   },
   {
-    id: "chat-tiempo-real",
-    title: "ChatRoom en Tiempo Real",
-    description: "Aplicación de chat grupal con salas temáticas usando WebSockets.",
-    category: "personal",
-    featured: false,
-    technologies: ["Node.js", "JavaScript", "MySQL"],
-    image: "placeholder-5",
-    video: "",
-    github: "https://github.com/tu-usuario/chatroom-realtime",
-    demo: "",
-    problem: "[Placeholder] Quería entender cómo funciona la comunicación en tiempo real más allá de peticiones HTTP tradicionales.",
-    solution: "[Placeholder] Implementé un servidor con WebSockets que permite crear salas de chat y enviar mensajes instantáneos entre varios usuarios conectados.",
-    features: [
-      "Salas de chat creadas dinámicamente",
-      "Mensajes en tiempo real sin recargar la página",
-      "Historial de mensajes persistente",
-      "Indicador de usuarios conectados"
+    "id": "portafolio",
+    "title": "Portafolio personal",
+    "description": "Sitio personal para presentar mis proyectos, tecnologías y experiencia, con filtros y páginas de detalle.",
+    "category": "personal",
+    "featured": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
-    role: "[Placeholder] Proyecto individual: backend con Node.js y Socket.io, frontend con JavaScript puro.",
-    learned: "[Placeholder] Cómo funcionan los WebSockets a bajo nivel y a manejar el estado de múltiples conexiones simultáneas."
-  },
-  {
-    id: "gestor-tareas-universitario",
-    title: "Gestor de Tareas Colaborativo",
-    description: "Herramienta tipo Kanban para organizar entregas y proyectos en equipo durante la universidad.",
-    category: "university",
-    featured: false,
-    technologies: ["React", "Node.js", "MongoDB"],
-    image: "placeholder-6",
-    video: "",
-    github: "https://github.com/tu-usuario/gestor-tareas",
-    demo: "",
-    problem: "[Placeholder] En proyectos grupales de la universidad perdíamos tiempo coordinando quién hacía qué por chat.",
-    solution: "[Placeholder] Un tablero Kanban simple donde el equipo mueve tareas entre 'Por hacer', 'En progreso' y 'Terminado', con notificaciones básicas.",
-    features: [
-      "Tableros Kanban con arrastrar y soltar",
-      "Asignación de tareas por integrante",
-      "Fechas límite con recordatorios",
-      "Vista de progreso por proyecto"
+    "image": "assets/projects/portafolio.svg",
+    "imageAlt": "Ilustración del portafolio personal de José Rea",
+    "imageCaption": "Ilustración de referencia del portafolio personal.",
+    "github": "https://github.com/joserea-uees/portafolio",
+    "demo": "index.html",
+    "problem": "Necesitaba un espacio propio para presentar mis proyectos, explicar mi participación y facilitar el contacto profesional.",
+    "solution": "Desarrollé un sitio con HTML, CSS y JavaScript, con proyectos organizados en un archivo de datos, filtros combinables y una página de detalle para cada trabajo.",
+    "features": [
+      "Filtros por categoría y tecnología.",
+      "Páginas de detalle con funcionalidades y participación.",
+      "Imágenes de referencia para cada proyecto.",
+      "Diseño adaptable y navegación móvil.",
+      "Secciones de tecnologías, formación y contacto."
     ],
-    role: "[Placeholder] Desarrollo del frontend en React y de la lógica de arrastrar/soltar de tareas.",
-    learned: "[Placeholder] Manejo de estado complejo en React y a trabajar con Git en equipo sin pisarnos el trabajo unos a otros."
+    "role": "Proyecto personal: personalización de la interfaz, organización del contenido y desarrollo de filtros y vistas de detalle.",
+    "learned": "Manipulación del DOM, estilos adaptables con CSS y organización de contenido reutilizable en JavaScript. También aprendí a comunicar mi trabajo técnico de forma clara."
   }
-];
-
-/**
+];/**
  * Catálogo de tecnologías conocidas, agrupadas por categoría.
  * Para agregar o quitar una tecnología, solo edita este objeto.
  * "icon" es un ícono de Lucide (https://lucide.dev/icons) por nombre.
  */
 const TECHNOLOGIES = {
   Frontend: [
+    {"name":"Angular","icon":"code-2"},
+    {"name":"TypeScript","icon":"file-code-2"},
+    {"name":"Tailwind CSS","icon":"palette"},
+    {"name":"RxJS","icon":"workflow"},
+    {"name":"Chart.js","icon":"chart-column"},
+    {"name":"SheetJS","icon":"table"},
+    {"name":"jsPDF","icon":"file-text"},
     { name: "HTML", icon: "file-code-2" },
     { name: "CSS", icon: "palette" },
     { name: "JavaScript", icon: "file-json-2" },
     { name: "React", icon: "atom" }
   ],
   Backend: [
+    {"name":"NestJS","icon":"server"},
+    {"name":"TypeORM","icon":"database"},
+    {"name":"JWT","icon":"key-round"},
     { name: "PHP", icon: "server" },
     { name: "Laravel", icon: "flame" },
     { name: "Node.js", icon: "hexagon" },
@@ -188,6 +225,14 @@ const TECHNOLOGIES = {
     { name: "MongoDB", icon: "leaf" }
   ],
   Herramientas: [
+    { name: "Vite", icon: "zap" },
+    { name: "Zod", icon: "list-checks" },
+    { name: "Firebase Hosting", icon: "cloud" },
+    { name: "Firebase Authentication", icon: "shield-check" },
+    {"name":"Swagger","icon":"book-open"},
+    {"name":"Vitest","icon":"check-check"},
+    {"name":"Supertest","icon":"test-tubes"},
+    {"name":"Bruno","icon":"send"},
     { name: "Git", icon: "git-branch" },
     { name: "GitHub", icon: "github" },
     { name: "Docker", icon: "container" },
@@ -204,23 +249,32 @@ const TIMELINE = [
   {
     type: "education",
     title: "Ingeniería en Ciencias de la Computación",
-    place: "[Nombre de tu universidad]",
-    period: "[2023 — presente]",
-    description: "[Placeholder] Enfoque en desarrollo de software, estructuras de datos y bases de datos."
+    place: "Universidad de Especialidades Espíritu Santo (UEES)",
+    period: "2023 — presente",
+    description: "Formación en desarrollo de software, estructuras de datos y bases de datos."
   },
   {
     type: "certification",
-    title: "[Nombre del curso o certificación]",
-    place: "[Plataforma o institución]",
-    period: "[Año]",
-    description: "[Placeholder] Breve descripción de lo que cubrió el curso o certificación."
+    title: "AWS Academy Graduate — Cloud Developing",
+    place: "AWS Academy",
+    period: "Diciembre de 2026",
+    description: "Formación completada en Cloud Developing, con una duración de 40 horas.",
+    credential: "https://www.credly.com/go/HFJvTkzb"
+  },
+  {
+    type: "certification",
+    title: "AWS Academy Graduate — Cloud Web Application Builder",
+    place: "AWS Academy",
+    period: "Diciembre de 2026",
+    description: "Formación completada en Cloud Web Application Builder, con una duración de 12 horas.",
+    credential: "https://www.credly.com/go/q1jt7UnH"
   },
   {
     type: "experience",
-    title: "[Puesto o rol]",
-    place: "[Empresa u organización]",
-    period: "[Periodo]",
-    description: "[Placeholder] Breve descripción de tus responsabilidades y logros en esta experiencia."
+    title: "Desarrollador web",
+    place: "Cámara de Comercio de Samborondón — Pulsotek",
+    period: "2026",
+    description: "Desarrollo de aplicaciones web para apoyar los procesos de la organización, con trabajo en interfaces, lógica de negocio e integración de bases de datos."
   }
 ];
 

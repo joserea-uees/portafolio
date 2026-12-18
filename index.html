@@ -23,8 +23,7 @@
 <!-- ===================== NAV ===================== -->
 <header class="nav">
   <a href="#inicio" class="nav-brand" aria-label="Ir a inicio">
-    <img class="nav-logo" src="assets/logo.svg" alt="Logo José Rea">
-    José Miguel Rea
+    José Rea
   </a>
 
   <nav aria-label="Navegación principal">
@@ -58,9 +57,8 @@
       <h1>José Rea</h1>
       <p class="hero-role"><span class="dim">&gt;</span> Computer Science Engineering Student &amp; Software Developer</p>
       <p class="hero-desc">
-        Construyo aplicaciones web de extremo a extremo: desde el modelo de datos hasta
-        la interfaz que usa la gente. Me interesa especialmente el desarrollo backend,
-        las bases de datos y aprender cómo escalan los sistemas reales.
+        Desarrollo aplicaciones web, desde la interfaz hasta el backend y las bases de datos.
+        En cada proyecto aplico mis conocimientos y busco soluciones claras, funcionales y bien estructuradas.
       </p>
       <div class="hero-actions">
         <a href="#proyectos" class="btn btn-primary">
@@ -117,9 +115,8 @@
       </div>
 
       <div class="filter-select-wrap">
-        <select class="filter-select" id="filterTech" aria-label="Filtrar por tecnología">
-          <option value="all">Todas las tecnologías</option>
-        </select>
+        <button class="filter-select" id="filterTech" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="techOptions"><span>Todas las tecnologías</span></button>
+        <div class="tech-options" id="techOptions" role="listbox" aria-label="Filtrar por tecnología" hidden></div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
       </div>
     </div>
@@ -146,33 +143,31 @@
 
     <div class="about-grid">
       <div class="about-card">
-        <div class="about-avatar">JR</div>
+        <img class="about-avatar about-photo" src="assets/jose-rea-profile.png" alt="Retrato de José Rea" width="1254" height="1254" loading="lazy" decoding="async">
         <h3>José Miguel Rea</h3>
         <p class="small">Guayaquil, Ecuador</p>
       </div>
 
       <div class="about-body">
         <p>
-          Soy <strong>[Placeholder: cuéntanos quién eres en una frase — por ejemplo,
-          "estudiante de Ingeniería en Ciencias de la Computación apasionado por el desarrollo web"]</strong>.
-          Actualmente estudio <strong>[Placeholder: nombre de tu carrera y universidad]</strong>,
-          donde me enfoco en el desarrollo de software y las bases de datos.
+          Soy <strong>José Rea</strong>, estudiante de Ingeniería en Ciencias de la Computación
+          en Guayaquil, Ecuador. Desarrollo aplicaciones web que integran interfaces,
+          lógica de negocio y bases de datos.
         </p>
         <p>
-          Me interesa especialmente <strong>[Placeholder: tus áreas de interés, por ejemplo desarrollo backend,
-          arquitectura de software, ciencia de datos, etc.]</strong>. Disfruto tomar un problema real y
-          convertirlo en un sistema que funcione bien, sea fácil de mantener y de entender para otras personas.
+          En mis proyectos trabajo desde la organización de los datos hasta la implementación
+          de las funciones que necesita el usuario. Busco escribir <strong>código claro y organizado</strong>,
+          con soluciones que sean fáciles de utilizar y mantener.
         </p>
         <p>
-          A mediano plazo, mi objetivo es <strong>[Placeholder: tu objetivo profesional — por ejemplo,
-          "unirme a un equipo de desarrollo donde pueda seguir creciendo como ingeniero de software y
-          eventualmente especializarme en sistemas backend a gran escala"]</strong>.
+          Complemento mi formación con proyectos académicos y personales, en los que aplico
+          distintas tecnologías y sigo fortaleciendo mis conocimientos de desarrollo de software.
         </p>
         <div class="about-tags">
+          <span class="about-tag">Desarrollo web</span>
+          <span class="about-tag">Frontend</span>
           <span class="about-tag">Backend</span>
           <span class="about-tag">Bases de datos</span>
-          <span class="about-tag">Desarrollo web</span>
-          <span class="about-tag">[Tu interés aquí]</span>
         </div>
       </div>
     </div>
